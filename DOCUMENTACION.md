@@ -742,9 +742,8 @@ tail -n 100 creditos.log
 ### Contacto y Soporte
 
 Para soporte técnico o reportar problemas:
-- 📧 Email: soporte@creditossistema.com
-- 📞 Teléfono: +52 (55) 1234-5678
-- 🌐 Documentación: https://docs.creditossistema.com
+- 📧 Email: bryandejesus00938@gmail.com
+- 📞 Teléfono: +52 (421) 106-5775
 
 ---
 
